@@ -31,7 +31,7 @@ A full-featured school administration portal built with PHP, MySQL, and Tailwind
 
 ```bash
 # 1. Clone into htdocs
-git clone https://github.com/YOUR_USERNAME/campusdesk.git C:/xampp/htdocs/campusdesk
+git clone https://github.com/VisheshDevv/campusdesk.git C:/xampp/htdocs/campusdesk
 
 # 2. Create the .env file from the example
 cp .env.example .env
